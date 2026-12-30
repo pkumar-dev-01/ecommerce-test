@@ -1,7 +1,6 @@
 {
   "recommendations": [
-    "esbenp.prettier-vscode",
-    "editorconfig.editorconfig",
-    "qwtel.sqlite-viewer"
+    "ms-python.python",
+    "ms-python.vscode-pylance"
   ]
 }

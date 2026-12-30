@@ -1,0 +1,7 @@
+# Backend base dependencies (NX-107)
+# Sprint 2 (NX-202) will add the FastAPI application dependencies on top of this file.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
