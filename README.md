@@ -1,16 +1,21 @@
-# Lab Repository
+# NX E-Commerce Lab — Full-Stack to AI Agents
 
-Hands-on lab repository for the E-Commerce Engineering programme (Sprint 1, NX-104).
+Lab repository for the **E-Commerce Engineering: Full-Stack to AI Agents** programme (Sprint 1: Prerequisites & Development Environment Setup).
 
-## Monorepo layout
+## Monorepo Layout
 
-- `frontend/` — customer-facing web application
-- `backend/` — API and services
-- `cms/` — content management
+- `frontend/` — customer-facing web app (UI, components, client-side state)
+- `backend/` — API services, business logic and integrations
+- `cms/` — content management service for products, categories and pages
 
-## Branch workflow
+## Branch Workflow
 
-- `main` is the stable, deployable branch.
-- All work happens on short-lived feature branches created from `main`.
-- Changes land on `main` only via pull request and review.
-- Commits follow the Conventional Commit format (`feat:`, `fix:`, `docs:`, `chore:`).
+- `main` is the protected, always-deployable branch; direct pushes are not allowed.
+- All feature work happens on short-lived branches and lands in `main` only through a pull request with review.
+- Branch prefixes: `feature/`, `fix/`, `chore/`, `docs/` (e.g. `feature/nx-105-product-api`).
+
+## Getting Started
+
+1. `git clone <this repo>` and open the repo root as the VS Code workspace.
+2. Verify environment: `git --version`, `git config --global --list`.
+3. Work on a prefixed branch, commit with conventional messages, push and open a PR into `main`.
