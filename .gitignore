@@ -11,3 +11,14 @@ __pycache__/
 
 # SQLite database files
 *.db
+
+# Strapi CMS
+cms/.env
+cms/.tmp/
+*.db
+node_modules/
+# Strapi CMS
+cms/.env
+cms/.tmp/
+*.db
+node_modules/
