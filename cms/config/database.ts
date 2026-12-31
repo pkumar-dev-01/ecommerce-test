@@ -1,4 +1,4 @@
-// cms/config/database.ts - Strapi 5 shape: client + connection.filename
+// cms/config/database.ts — Strapi 5 shape (client + connection.filename)
 export default ({ env }) => ({
   connection: {
     client: 'sqlite',
